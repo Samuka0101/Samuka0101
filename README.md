@@ -104,4 +104,4 @@ I enjoy investigating problems and combining technical and creative skills. I co
 - **Email:** [sjs076008@gmail.com](mailto:sjs076008@gmail.com)
 - **Portfolio repository:** [curriculo-samuel](https://github.com/Samuka0101/curriculo-samuel)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1565C0&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=add8e6&height=100&section=footer" alt="" />
