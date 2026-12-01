@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1565C0&height=120&section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=add8e6&height=120&section=header" alt="" />
 
 # Hi, I'm Samuel Sbaraine 
 
@@ -26,9 +26,11 @@ Federal Institute of Paraná — IFPR
 
 ## Featured Projects
 
-### MathBlock — Educational Math Game
+### MATHBLOCK — Educational Math Game
 
 <img src="./banner.png" width="100%" alt="MathBlock — Educational Puzzle Game, featuring floating islands, mathematical symbols, and a colorful block world" />
+
+[View repository](https://github.com/Yanszpereira/MATHBLOCK)
 
 Educational game focused on learning mathematics. I contributed as the project's creator and programmer, combining game development with educational challenges.
 
