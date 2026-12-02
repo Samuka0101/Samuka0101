@@ -65,7 +65,7 @@ Features include shared-keyboard controls, ball physics, shooting mechanics, sco
 
 [View repository](https://github.com/Samuka0101/basketball-atari-game)
 
-### Rato — Unity Platformer
+### The Last Of Cheese — Unity Platformer
 
 Collaborative 2D platformer developed in Unity with C#.
 
